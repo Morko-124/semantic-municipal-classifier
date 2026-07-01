@@ -1,0 +1,48 @@
+{
+  "categoria": "Administración y Trámites",
+  "subcategoria": "Licencias / Cédulas",
+  "semantic_core": {
+    "phrases": [
+      "licencia de conducir",
+      "registro de conducir",
+      "renovar licencia"
+    ]
+  },
+  "semantic_support": {
+    "phrases": [
+      "turno para licencia",
+      "sacar licencia"
+    ],
+    "tokens": [
+      "licencia",
+      "registro"
+    ]
+  },
+  "negative_semantic": {
+    "phrases": [
+      "licencia médica",
+      "certificado médico",
+      "turno inspeccion vehicular"
+    ],
+    "tokens": [
+      "salud",
+      "inspeccion vehicular"
+    ]
+  },
+  "examples": {
+    "positive": [
+      "Quiero renovar mi licencia de conducir"
+    ],
+    "negative": [
+      "Necesito turno para Inspección vehicular"
+    ]
+  },
+  "descripcion": "Contexto demo sintético para portafolio público.",
+  "metadata": {
+    "source": "synthetic_public_demo",
+    "contains_real_data": false
+  },
+  "default_policy": {
+    "fallback_only": false
+  }
+}

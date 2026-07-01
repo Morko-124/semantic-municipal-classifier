@@ -1,0 +1,268 @@
+{
+  "Administración y Trámites": [
+    "Consulta de trámites", 
+    "Expedientes / Trámites",
+    "Recepción de trámites",
+    "Requisitos / documentación",
+    "ABM (Alta / Baja / Modificación)", 
+    "Gestión / Datos",
+    "Documentos / Pasaportes",
+    "Licencias / Cédulas",
+    "Libreta Sanitaria",
+    "Patentes / Inmuebles",
+    "Consulta y gestión de deuda",  
+    "Firma digital",
+    "Catastro", 
+    "Medianería / Límites",
+    "Tarjeta de transporte",
+    "Portal de Servicios",
+    "Causas", 
+    "Registro civil"
+  ],
+  
+  "Animales y Zoonosis": [
+    "Control animal",
+    "Maltrato animal",
+    "Animal en situación de abandono",
+    "Inspección / prevención animal",
+    "Castración / esterilización",
+    "Vacunación animal",
+    "Veterinarios / centros de atención",
+    "Zoonosis (Consultas)",
+    "Fauna"
+  ],
+
+    "Autorizaciones y Obra Social": [
+    "Autorización de cobertura",
+    "Validaciones de obra social"
+  ],
+
+    "Atención Social": [
+    "Solicitud de materiales", 
+    "Solicitud de mercadería", 
+    "Niñez", 
+    "Certificado de discapacidad", 
+    "Comedores / merenderos", 
+    "Economía social", 
+    "Operativo territorial", 
+    "Defensa Civil", 
+    "Defensoría del Pueblo", 
+    "Jubilaciones / trámites", 
+    "Potenciar Trabajo", 
+    "Programas sociales", 
+    "Vacío / sin información", 
+    "Programa identidad" 
+  ],
+
+  "Comercios": [
+    "Habilitaciones", 
+    "Falta de habilitación comercial", 
+    "Seguridad e higiene", 
+    "Mercadería vencida o deteriorada", 
+    "Venta en eventos", 
+    "Consultas (C)" 
+  ],
+
+  "Cultura y Eventos": [
+    "Agenda / eventos", 
+    "Inscripción / entradas", 
+    "Talleres culturales", 
+    "Festival Local", 
+    "Teatro Cívico", 
+    "Consulta (C/E)" 
+  ],
+
+  "Deportes y Recreación": [
+    "Polideportivos / sedes", 
+    "Torneos / competencias", 
+    "Requisitos / documentación", 
+    "Bicicletas públicas", 
+    "Consulta (D/R)", 
+    "Colonias (verano / invierno)", 
+    "Eventos deportivos", 
+    "Mi Poli / gestión", 
+    "Actividades" 
+  ],
+
+  "Educación": [
+    "Educación para adultos", 
+    "Capacitación, talleres y cursos", 
+    "Infraestructura escolar", 
+    "Docentes y personal educativo", 
+    "Educación especial e inclusión", 
+    "Consultas generales de educación", 
+    "Habilidades Digitales" 
+  ],
+
+  "Empleo y Emprendedores": [
+    "Consulta de vacantes laborales", 
+    "Envío de CV / Curriculum Vitae", 
+    "Consulta Pymes", 
+    "Consulta Emprendedores",   
+    "Vacío / sin información" 
+
+  ],
+
+  "Espacio Público": [
+    "Infraestructura / Urbanización", 
+    "Alumbrado público", 
+    "Mantenimiento de espacios públicos", 
+    "Vía pública (Circulación peatonal y vial)", 
+    "Poste defectuoso", 
+    "Vacío / sin información" 
+  ],
+
+  "Infracciones": [
+    "Consulta de infracciones", 
+    "Pago de multas", 
+    "Libre deuda", 
+    "Retención y secuestros", 
+    "Acta impugnable o presuntamente errónea", 
+    "Falta de documentación vehicular / inspección", 
+    "Contravencional", 
+    "Vacío / sin información" 
+  ],
+
+  "Inspección": [
+    "Inspecciones generales", 
+    "Inspecciones comerciales", 
+    "Inspecciones por denuncia", 
+    "Inspecciones ambientales", 
+    "Inspecciones de obras" 
+  ],
+
+  "Mesa de Entradas": [
+    "Consultas", 
+    "Atención ciudadana",  
+    "Reitera", 
+    "Solicitud", 
+    "Agente / Operador", 
+    "Reclamos" 
+
+  ],
+
+  "No Específica": [
+    "Vacío / sin información"
+  ],
+  "Registro Cívico y Elecciones": [
+    "Consulta registro cívico", 
+    "Consulta elecciones", 
+    "Candidatos", 
+    "Denuncias y anomalías electorales" 
+
+  ],    
+  "Participación Ciudadana": [
+    "Votación", 
+    "Consulta general (PP)", 
+    "Consulta de módulos", 
+    "Estado / seguimiento", 
+    "Presentación de proyecto", 
+    "Resultados / ganadores" 
+  ],
+
+  "Salud": [
+    "Turnos médicos", 
+    "Turnos médicos (obra social)", 
+    "Centros de salud", 
+    "Estudios médicos", 
+    "Telemedicina", 
+    "Programas de salud", 
+    "Vacunación", 
+    "Vacío / sin información",   
+    "Farmacias" 
+],
+
+  "Seguridad y Control": [
+    "Denuncias", 
+    "Refuerzo de patrullaje", 
+    "Disturbios en vía pública", 
+    "Ruidos molestos", 
+    "Venta ambulante", 
+    "Control preventivo", 
+    "Cámaras de seguridad", 
+    "Patrullaje local",   
+    "Ojos y oídos en alerta", 
+    "Denuncia por venta de sustancias", 
+    "Consultas (S/C)",   
+    "Defensa del consumidor", 
+    "Falta de habilitación de obra" 
+  ],
+
+  "Servicios Públicos": [
+    "Electricidad (Red)", 
+    "Agua potable", 
+    "Cloacas / Saneamiento", 
+    "Gas", 
+    "Telecomunicaciones", 
+    "Otros servicios de red" 
+  ],
+
+  "Sistema / Bot": [
+    "Prueba AI",
+    "Evento del sistema"
+  ],
+
+  "Sostenible": [
+    "Medio ambiente", 
+    "Capacitaciones", 
+    "Kit de semillas y plantas", 
+    "Recolección de ramas / residuos", 
+    "Poda correctiva", 
+    "Contenedores", 
+    "Puntos de reciclaje", 
+    "Quema de residuos", 
+    "Barrido y limpieza", 
+    "Efluentes", 
+    "Consultas (S)", 
+    "Microbasurales", 
+    "Arbolado urbano" 
+  ],
+
+  "Tránsito y Seguridad Vial": [
+    "Semáforo fuera de servicio / falta de sincronización", 
+    "Vehículo abandonado en vía pública",  
+    "Vehículo mal estacionado", 
+    "Solicitud de reductores de velocidad", 
+    "Estacionamiento medido", 
+    "Inspectores de tránsito",   
+    "Control de tránsito",   
+    "Fotomultas",   
+    "Inspección vehicular",   
+    "Siniestros / accidentes",   
+    "Transporte público", 
+    "Consultas (T/S)"   
+  ],
+
+ "Transparencia": [
+    "Presupuesto", 
+    "Gestión", 
+    "Municipio", 
+    "Ordenanzas", 
+    "Territorial / Obras", 
+    "Otros" 
+  ],
+
+  "Tributario": [
+    "Impuestos (general)",
+    "Tasa de servicios urbanos", 
+    "Tributos municipales (general)", 
+    "Tributos municipales (rodados)", 
+    "Portal tributario local",   
+    "Certificado fiscal", 
+    "Impuesto municipal", 
+    "Autoridad fiscal" 
+
+  ],
+
+"Centro Territorial": [
+    "Consulta Centro Territorial",
+    "Ubicación / cuál es mi Centro Territorial",
+    "Alcance de Centro Territorial",
+    "Reclamo Centro Territorial"
+  ],
+  "Innovación": [
+    "Programas"
+  ]
+}
+
+

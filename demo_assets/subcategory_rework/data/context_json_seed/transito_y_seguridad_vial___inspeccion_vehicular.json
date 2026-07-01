@@ -1,0 +1,42 @@
+{
+  "categoria": "Tránsito y Seguridad Vial",
+  "subcategoria": "Inspección vehicular",
+  "semantic_core": {
+    "phrases": [
+      "inspección técnica vehicular",
+      "turno inspeccion vehicular"
+    ]
+  },
+  "semantic_support": {
+    "phrases": [
+      "sacar turno para inspeccion vehicular"
+    ],
+    "tokens": [
+      "inspeccion vehicular"
+    ]
+  },
+  "negative_semantic": {
+    "phrases": [
+      "licencia de conducir"
+    ],
+    "tokens": [
+      "licencia"
+    ]
+  },
+  "examples": {
+    "positive": [
+      "Necesito sacar turno para Inspección vehicular"
+    ],
+    "negative": [
+      "Quiero renovar licencia"
+    ]
+  },
+  "descripcion": "Contexto demo sintético para portafolio público.",
+  "metadata": {
+    "source": "synthetic_public_demo",
+    "contains_real_data": false
+  },
+  "default_policy": {
+    "fallback_only": false
+  }
+}

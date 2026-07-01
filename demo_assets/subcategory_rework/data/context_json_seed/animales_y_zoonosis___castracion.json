@@ -1,0 +1,46 @@
+{
+  "categoria": "Animales y Zoonosis",
+  "subcategoria": "Castración / esterilización",
+  "semantic_core": {
+    "phrases": [
+      "turno castración",
+      "castrar mascota"
+    ]
+  },
+  "semantic_support": {
+    "phrases": [
+      "castrar perro",
+      "castrar gato"
+    ],
+    "tokens": [
+      "castración",
+      "mascota"
+    ]
+  },
+  "negative_semantic": {
+    "phrases": [
+      "turno médico",
+      "licencia de conducir"
+    ],
+    "tokens": [
+      "salud",
+      "licencia"
+    ]
+  },
+  "examples": {
+    "positive": [
+      "Quiero turno para castrar a mi perro"
+    ],
+    "negative": [
+      "Necesito turno médico"
+    ]
+  },
+  "descripcion": "Contexto demo sintético para portafolio público.",
+  "metadata": {
+    "source": "synthetic_public_demo",
+    "contains_real_data": false
+  },
+  "default_policy": {
+    "fallback_only": false
+  }
+}

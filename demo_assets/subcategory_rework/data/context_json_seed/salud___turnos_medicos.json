@@ -1,0 +1,48 @@
+{
+  "categoria": "Salud",
+  "subcategoria": "Turnos médicos",
+  "semantic_core": {
+    "phrases": [
+      "turno médico",
+      "turno con especialista",
+      "consulta con pediatra"
+    ]
+  },
+  "semantic_support": {
+    "phrases": [
+      "turno para clínica médica"
+    ],
+    "tokens": [
+      "pediatra",
+      "odontólogo"
+    ]
+  },
+  "negative_semantic": {
+    "phrases": [
+      "turno licencia",
+      "turno inspeccion vehicular",
+      "turno castración"
+    ],
+    "tokens": [
+      "inspeccion vehicular",
+      "licencia",
+      "zoonosis"
+    ]
+  },
+  "examples": {
+    "positive": [
+      "Necesito turno con pediatra"
+    ],
+    "negative": [
+      "Necesito turno para castración"
+    ]
+  },
+  "descripcion": "Contexto demo sintético para portafolio público.",
+  "metadata": {
+    "source": "synthetic_public_demo",
+    "contains_real_data": false
+  },
+  "default_policy": {
+    "fallback_only": false
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "runtime": {
+    "category_uses_stanza": false,
+    "subcategory_uses_stanza": true,
+    "ollama_runtime": false,
+    "audit_every_vote": true,
+    "default_if_weak": true
+  },
+  "category": {
+    "tipo_direct_irrevocable": true,
+    "flow_domain_majority_enabled": true,
+    "flow_domain_majority_min_margin": 1,
+    "tipo_direct_weight": 999.0,
+    "flow_domain_majority_weight": 5.0,
+    "flow_exact_weight": 2.4,
+    "flow_prefix_weight": 1.5,
+    "flow_last_weight": 0.8,
+    "grupo_specific_weight": 1.0,
+    "asunto_strong_ngram_weight": 1.2,
+    "generic_flow_max_weight": 0.0,
+    "close_tie_margin": 0.25,
+    "weak_case_default_threshold": 1.2,
+    "asunto_hard_trigger_weight": 30.0,
+    "asunto_soft_hint_weight": 3.0
+  },
+  "subcategory": {
+    "candidate_scope": "siblings_only",
+    "min_score_to_escape_default": 4.0,
+    "min_gap_to_escape_default": 1.25,
+    "required_evidence_blocks": true,
+    "default_context_can_vote_positive": false,
+    "generic_flow_can_vote": false,
+    "generic_group_can_vote": false,
+    "single_token_support_max_weight": 0.25,
+    "phrase_match_required_for_named_entities": true,
+    "navigation_subject_forces_default": true,
+    "min_direct_flow_score": 8.0
+  },
+  "weights": {
+    "required_any": 10.0,
+    "required_all": 12.0,
+    "strong_phrase": 8.0,
+    "entity_phrase": 7.0,
+    "trigger_positive": 5.0,
+    "tipo_specific": 4.0,
+    "flow_specific": 2.0,
+    "grupo_specific": 1.0,
+    "support_phrase": 1.0,
+    "support_token": 0.25,
+    "negative_phrase": -8.0,
+    "negative_token": -3.0,
+    "missing_required_block": -999.0
+  },
+  "json_audit": {
+    "max_generic_support_ratio": 0.05,
+    "ban_bot_terms_in_positive_context": true,
+    "ban_greeting_in_semantic_core": true,
+    "require_required_any_for_named_subcategories": true,
+    "require_negative_confusors": true
+  },
+  "learning": {
+    "append_valid_corrections_to_master": true,
+    "mine_negative_corrections": true,
+    "mine_trigger_precision": true,
+    "mine_flow_purity": true,
+    "generate_semantic_proposals": true,
+    "auto_apply_high_confidence": false
+  }
+}

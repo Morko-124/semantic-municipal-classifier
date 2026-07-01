@@ -1,0 +1,10 @@
+{
+  "version": "subject_memory_public_empty_v1",
+  "metadata": {
+    "note": "Empty public placeholder. Build private indexes from sanitized corrections only."
+  },
+  "exact_category": {},
+  "exact_subcategory_by_category": {},
+  "category_triggers": {},
+  "subcategory_triggers_by_category": {}
+}

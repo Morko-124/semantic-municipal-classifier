@@ -1,0 +1,46 @@
+{
+  "categoria": "Espacio Público",
+  "subcategoria": "Vía pública (Circulación peatonal y vial)",
+  "semantic_core": {
+    "phrases": [
+      "bacheo",
+      "pozo en la calle",
+      "mantenimiento de calle"
+    ]
+  },
+  "semantic_support": {
+    "phrases": [
+      "arreglo de calle",
+      "calle de tierra"
+    ],
+    "tokens": [
+      "bache",
+      "asfalto"
+    ]
+  },
+  "negative_semantic": {
+    "phrases": [
+      "vehículo abandonado",
+      "multa de tránsito"
+    ],
+    "tokens": [
+      "multa"
+    ]
+  },
+  "examples": {
+    "positive": [
+      "Hay un pozo en la calle"
+    ],
+    "negative": [
+      "Tengo una multa de tránsito"
+    ]
+  },
+  "descripcion": "Contexto demo sintético para portafolio público.",
+  "metadata": {
+    "source": "synthetic_public_demo",
+    "contains_real_data": false
+  },
+  "default_policy": {
+    "fallback_only": false
+  }
+}

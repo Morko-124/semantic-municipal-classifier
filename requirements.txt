@@ -1,0 +1,5 @@
+pandas>=2.0
+tqdm>=4.66
+openpyxl>=3.1
+# Opcional: sólo si querés activar --use-stanza-nlp
+# stanza>=1.8

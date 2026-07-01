@@ -1,0 +1,6 @@
+Caso: #,Asunto,Caso: Etiquetas,Tipo,Grupo
+DEMO-001,Quiero renovar mi licencia de conducir,Mesa trámites,Licencias -> Renovación,Atención ciudadana
+DEMO-002,Necesito sacar turno para Inspección vehicular,Mesa tránsito,,Atención ciudadana
+DEMO-003,Hay un pozo grande en la calle,Mesa espacio público,,Atención ciudadana
+DEMO-004,Quiero turno con pediatra,Mesa salud,,Salud
+DEMO-005,Turno para castrar a mi perro,Mesa zoonosis,Zoonosis -> Castración,Atención ciudadana
